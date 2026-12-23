@@ -9,7 +9,7 @@ Solutions to the five homework notebooks for the **Hands-on Deep Learning** cour
 | [HW1](HW1_ungraded.ipynb) | PyTorch tensors, broadcasting, vectorization | ungraded | ✅ Complete |
 | [HW2](HW2.ipynb) | Polynomial regression, random features & double descent, FCN vs. CNN, activations & initialization | Exercises 2 & 3 | ✅ Complete |
 | [HW3](HW3.ipynb) | Optimizers & hyperparameter tuning, hand-crafted features (HOG/HSV), rotation augmentation, adversarial examples | Exercises 2 & 4 | ✅ Complete |
-| [HW4](HW4.ipynb) | Neural style transfer, variational autoencoder on CelebA | Exercises 1 & 2 | ⏳ Code and answers complete; outputs from the full run are being added |
+| [HW4](HW4.ipynb) | Neural style transfer, variational autoencoder on CelebA | Exercises 1 & 2 | ✅ Complete |
 | [HW5](HW5_Diffusion_Models.ipynb) | Diffusion models (DDPM/DDIM), classifier guidance | Exercises 1 & 2 | ✅ Complete |
 
 ## Contents
@@ -30,8 +30,8 @@ Building tensors without loops, broadcasting (Vandermonde and pairwise-distance 
 - **Ex. 4 (graded):** FGSM attacks on an MNIST CNN. Accuracy drops to 26.7% at ε = 0.2. Adversarial training (random ε, mixed clean + adversarial loss) recovers **89.3% at ε = 0.2** and keeps 98.8% clean accuracy.
 
 ### HW4 — Style transfer and VAE
-- **Ex. 1 (graded):** Gatys et al. style transfer using SqueezeNet features: content loss, Gram-matrix style loss and total-variation loss, starting from the content image and from random noise.
-- **Ex. 2 (graded):** convolutional VAE on 64×64 CelebA faces (reparameterization trick, BCE + KL loss), reconstructions, a "smile" attribute vector in latent space, and a discussion of dataset bias.
+- **Ex. 1 (graded):** Gatys et al. style transfer using SqueezeNet features: content loss, Gram-matrix style loss and total-variation loss. Starting from random noise gives almost the same final image as starting from the content image.
+- **Ex. 2 (graded):** convolutional VAE on 64×64 CelebA faces (reparameterization trick, BCE + KL loss), trained for 30 epochs on all 202,599 images (loss 6564.6 → 6304.5 per image). Adding the "smile" attribute vector to a face's latent code makes it smile. CelebA is 58.3% female (65.4% among smiling faces), which explains why the generated faces look mostly female.
 
 ### HW5 — Diffusion models
 - **Ex. 1 (graded):** closed-form forward noising, ε-prediction training of a small U-Net on 8×8 digits, noise vs. clean-image error as a function of t, and DDPM vs. deterministic DDIM sampling (5/20/50 vs. 200 steps).
@@ -44,7 +44,7 @@ Building tensors without loops, broadcasting (Vandermonde and pairwise-distance 
 | HW1, HW5 | Laptop CPU. HW5 trains for 1400 instead of 2000 steps on CPU, as the assignment allows; this is noted in the notebook. |
 | HW2 | Google Colab GPU |
 | HW3 | Ex. 1 sweep on a Colab GPU; Ex. 2 and Ex. 4 on CPU; the Ex. 1 grid search and Ex. 3 on a Kaggle T4 GPU. Because of this, the execution counts are not in top-to-bottom order. |
-| HW4 | Kaggle T4 GPU |
+| HW4 | Kaggle T4 GPU. Kaggle has no Google Drive, so the Drive-mount and CelebA-download cells use Kaggle's copy of CelebA instead; the original Colab code is kept in those cells as comments. |
 
 ## Running the notebooks
 
