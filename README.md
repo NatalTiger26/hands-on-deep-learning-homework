@@ -55,4 +55,4 @@ pip install torch torchvision matplotlib numpy scikit-learn scikit-image natsort
 jupyter notebook
 ```
 
-A GPU is strongly recommended for HW3 and HW4. HW4's first data cell mounts Google Drive, so outside Colab skip that cell. Datasets are not stored in this repository.
+A GPU is strongly recommended for HW3 and HW4. To run HW4 on Colab, uncomment the Google Drive and gdown lines in its data cells. Datasets are not stored in this repository.
